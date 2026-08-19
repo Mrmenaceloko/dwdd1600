@@ -1,0 +1,12 @@
+{
+  "name": "geerelatedsite",
+  "version": "1.0.0",
+  "description": "GEE RELATED ENT - Independent Label Website",
+  "private": true,
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
