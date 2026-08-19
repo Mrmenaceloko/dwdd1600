@@ -1,0 +1,15 @@
+{
+  "name": "geerelatedsite",
+  "version": "1.0.0",
+  "description": "GEE RELATED ENT - Independent Label Website",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["static-site"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
